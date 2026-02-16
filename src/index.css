@@ -113,3 +113,53 @@ code {
         border-bottom-color: inherit;
     }
 }
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    z-index: 1000;
+    font-family: Arial, sans-serif;
+}
+
+.whatsapp-icon {
+    width: 3rem;
+    height: 3rem;
+    background-color: #25d366;
+    border-radius:20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+    z-index: 2;
+}
+
+.whatsapp-text {
+    background-color: #25d366;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 7px;
+    margin-left: -5rem;
+    font-size: 13px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(2.5rem);
+    transition: all 0.5s ease;
+    white-space: nowrap;
+    z-index: 1;
+}
+
+/* Hover Effects */
+.whatsapp-float:hover .whatsapp-text {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(6rem);
+}
+
+.whatsapp-float:hover .whatsapp-icon {
+    transform: scale(1.1);
+}

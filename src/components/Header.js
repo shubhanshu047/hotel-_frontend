@@ -38,7 +38,7 @@ export const Header = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2 group">
             <div className="w-10 h-10 bg-gradient-to-br from-blue-600 to-blue-800 rounded-lg flex items-center justify-center transform group-hover:scale-105 transition-transform duration-200">
-              <span className="text-white font-bold text-xl">GC</span>
+              <span className="text-white font-bold text-xl">HR</span>
             </div>
             <div className="flex flex-col">
               <span className="text-lg font-bold text-gray-900 leading-tight">{hotelInfo.name}</span>

@@ -11,6 +11,7 @@ import Restaurant from "@/pages/Restaurant";
 import Gallery from "@/pages/Gallery";
 import Contact from "@/pages/Contact";
 import Booking from "@/pages/Booking";
+import WhatsAppButton from "./components/WhatsAppButton";
 
 function App() {
   return (
@@ -32,6 +33,7 @@ function App() {
         <Footer />
         <Toaster />
       </BrowserRouter>
+      <WhatsAppButton />
     </div>
   );
 }

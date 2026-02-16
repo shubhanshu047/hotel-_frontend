@@ -34,7 +34,7 @@ export const About = () => {
                 {hotelInfo.description}
               </p>
               <p className="text-gray-600 mb-6 leading-relaxed">
-                Located in the heart of Navi Mumbai's commercial district, Gold Crest Business Hotel has been serving discerning travelers for over 15 years. Our commitment to exceptional service, comfortable accommodations, and convenient location makes us the preferred choice for business professionals and tourists alike.
+                Located in the heart of Navi Mumbai's commercial district, Hotel Highland Residency has been serving discerning travelers for over 15 years. Our commitment to exceptional service, comfortable accommodations, and convenient location makes us the preferred choice for business professionals and tourists alike.
               </p>
               <p className="text-gray-600 mb-6 leading-relaxed">
                 We pride ourselves on offering modern amenities, clean and well-maintained rooms, and a dedicated staff that goes above and beyond to ensure your stay is comfortable and memorable. Whether you're in town for business meetings, exploring local attractions, or just passing through, we provide the perfect base for your Navi Mumbai experience.
