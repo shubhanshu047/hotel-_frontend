@@ -1,7 +1,7 @@
-// Mock data for Hotel Highland Residency
+// Mock data for Hotel Sai Sanidhya
 
 export const hotelInfo = {
-  name: "Hotel Highland Residency",
+  name: "Hotel Sai Sanidhya",
   tagline: "Your Premium Business Stay in Navi Mumbai",
   description: "This unpretentious hotel in a commercial district is 2 km from Airoli railway station, 9 km from Talao Pali Lake and 8 km from Kopineshwar Temple.",
   address: "Plot No. 36, Mulund - Airoli Rd, opposite Axis Bank, Sector 5, Airoli, Navi Mumbai, Maharashtra 400701",
@@ -24,7 +24,7 @@ export const hotelInfo = {
 export const heroImages = [
   {
     url: "https://images.unsplash.com/photo-1597171149529-7a8f69abe77b",
-    alt: "Hotel Highland Residency Exterior"
+    alt: "Hotel Sai Sanidhya Exterior"
   }
 ];
 
